@@ -1,0 +1,72 @@
+# Security Policy
+
+## Reporting a Vulnerability
+
+* Please report any security issues to the following email:
+    
+    `mailto:security@tadpole-labs.ai`
+-----
+
+## Public PGP Key
+
+|             |                  |
+| ----------- | ----------- |
+| Key ID      | `82BA76A63094AF27750BE969F8427EF4EBF19ACD` |
+| Key Type            | `RSA` |
+| Key Size            | `4096/4096` |
+| Expires            | `2027-04-20` |
+| UserID            |`Tadpole Labs Security <security@tadpole-labs.ai>`|
+|             |                  |
+```pgp
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+Fm6JwT+wR9wnlU/hASb/cL7ebHcjuvcewx0F
+=yKDT
+-----END PGP PUBLIC KEY BLOCK-----
